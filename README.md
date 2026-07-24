@@ -17,7 +17,7 @@ This repository contains the projects completed during my 1-Month Artificial Int
 
 ## How to Run
 1. Clone this repository to your local machine.
-2. Ensure you have Python installed along with the required libraries (`tensorflow`, `scikit-learn`, `numpy`).
+2. Ensure you have Python installed along with the required libraries (`tensorflow`, `scikit-learn`, `numpy`, `pandas`, `opencv-python`, `nltk`).
 3. Run the individual Python scripts for each project to train and evaluate the models.
 
 ---
